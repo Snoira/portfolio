@@ -1,13 +1,13 @@
 <div id="grid" class="min-h-screen">
 	<div class="welcome slide open">
 		<button class="btn">
-			<p class="title">welcome</p>
+			<p class="title">hello</p>
 		</button>
 		<div
 			class="content w-full h-full flex flex-col items-center justify-center"
 		>
 			<section>
-				<h1 class="title">Hi there</h1>
+				<h1 class="title">hi there</h1>
 				<p>
 					Nice to meet you, I'm <strong>Astro</strong>!<br />
 					I'm a static site generator that helps you build fast, modern
@@ -62,8 +62,10 @@
 		<button class="btn">
 			<p class="title">projects</p>
 		</button>
-		<div class="content">
-			<section class="w-full h-full">
+		<div
+			class="content w-full h-full flex flex-col items-center justify-center"
+		>
+			<section>
 				<h1 class="title">projects</h1>
 			</section>
 		</div>
@@ -74,15 +76,6 @@
 	#grid {
 		display: flex;
 		height: 100vh;
-	}
-	.slide.open {
-		flex-grow: 5;
-		transition: flex-grow 0.3s;
-	}
-
-	.slide.close {
-		flex-grow: 1;
-		transition: flex-grow 0.3s;
 	}
 
 	.btn {
@@ -126,6 +119,15 @@
 		background: #ffc2d4;
 	}
 
+	.slide.open {
+		flex-grow: 5;
+		transition: flex-grow 0.5s;
+	}
+
+	.slide.close {
+		flex-grow: 1;
+		transition: flex-grow 0.5s;
+	}
 	.close > .content {
 		display: none;
 	}
@@ -133,35 +135,24 @@
 	.open > .btn {
 		display: none;
 	}
-
-	/* :where(.welcome, .about, .games, .projects) {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		justify-content: flex-start;
-		transition: 300ms;
-	}
-
-	:where(.welcome, .about, .games, .projects):hover {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		justify-content: center;
-		transition: 300ms;
-	}
-
-	#grid:has(.welcome:hover) {
-		grid-template-columns: 5fr 1fr 1fr 1fr;
-	}
-
-	#grid:has(.about:hover) {
-		grid-template-columns: 1fr 5fr 1fr 1fr;
-	}
-
-	#grid:has(.games:hover) {
-		grid-template-columns: 1fr 1fr 5fr 1fr;
-	}
-	#grid:has(.projects:hover) {
-		grid-template-columns: 1fr 1fr 1fr 5fr; 
-	} */
 </style>
+
+<script>
+	const buttons = document.querySelectorAll(".btn");
+	const slides = document.querySelectorAll(".slide");
+
+	// Handle clicks on each button.
+	buttons.forEach((button, index) => {
+		button.addEventListener("click", () => {
+			slides.forEach((slide, idx) => {
+				if (index === idx) {
+					slide.classList.add("open");
+					slide.classList.remove("close");
+				} else {
+					slide.classList.add("close");
+					slide.classList.remove("open");
+				}
+			});
+		});
+	});
+</script>
