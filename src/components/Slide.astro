@@ -1,0 +1,94 @@
+---
+interface Props {
+    title: string;
+    bgColor: string;
+}
+
+const { title, bgColor } = Astro.props;
+---
+
+<div class="slide open" style={`background: #${bgColor};`}>
+    <button class="btn">
+        <p class="title">{title}</p>
+    </button>
+    <div
+        class="content w-full h-full flex flex-col items-center justify-center"
+    >
+        <slot />
+    </div>
+</div>
+
+<style>
+    .slide {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        overflow: hidden;
+        /* transition: flex-grow 0.5s; */
+        transition: max-width 0.2s ease-out;
+    }
+
+    .btn {
+        background: transparent;
+        cursor: pointer;
+        height: 100%;
+        width: 90px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .title {
+        font-size: 2rem;
+        color: #0b0829;
+    }
+
+    .btn p {
+        display: inline-block;
+        transform: rotate(-90deg);
+        position: absolute;
+        width: 100%;
+        bottom: 50px;
+    }
+
+    .content {
+        width: 0px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* .slide {
+        background-color: var(--bg-color, #f0f0f0);
+        border-radius: 8px;
+        padding: 16px;
+        margin: 16px 0;
+    }
+
+    .btn {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        width: 100%;
+        text-align: left;
+    }
+
+    .title {
+        font-size: 1.5rem;
+        color: var(--text-color, #333);
+    } */
+
+    /* .content {
+        display: none;  Initially hidden 
+    }
+
+    .slide.open .content {
+        display: block;   Show content when slide is open 
+    } */
+</style>
