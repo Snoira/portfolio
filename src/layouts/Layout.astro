@@ -11,16 +11,233 @@ import "../styles/global.css";
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro Basics</title>
 	</head>
-	<body class="min-h-screen">
-		<slot />
+	<body>
+		<!-- <slot /> -->
+		<div class="container">
+			<div class="container-slides">
+				<ul class="slides">
+					<li class="slide active welcome">
+						<!-- ändra från a till button?  -->
+						<a href="#" class="action">
+							<span>section title 1</span>
+						</a>
+						<div class="slide-content">
+							<h2>section title 1</h2>
+							<p>
+								lorem ipsum dolor sit amet, consectetur
+								adipiscing elit. Sed non risus. Suspendisse
+								lectus tortor, dignissim sit amet, adipiscing
+								nec, ultricies sed, dolor. Cras elementum
+								ultrices dignissim. Sed a libero. Sed cursus
+								turpis vitae tortor. lorem ipsum dolor sit amet,
+								consectetur adipiscing elit. Sed non risus.
+								Suspendisse lectus tortor, dignissim sit amet,
+								adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor. lorem ipsum dolor
+								sit amet, consectetur adipiscing elit. Sed non
+								risus. Suspendisse lectus tortor, dignissim sit
+								amet, adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor.
+							</p>
+						</div>
+					</li>
+					<li class="slide about">
+						<a href="#" class="action">
+							<span>section title 2</span>
+						</a>
+						<div class="slide-content">
+							<h2>section title 2</h2>
+							<p>
+								lorem ipsum dolor sit amet, consectetur
+								adipiscing elit. Sed non risus. Suspendisse
+								lectus tortor, dignissim sit amet, adipiscing
+								nec, ultricies sed, dolor. Cras elementum
+								ultrices dignissim. Sed a libero. Sed cursus
+								turpis vitae tortor. lorem ipsum dolor sit amet,
+								consectetur adipiscing elit. Sed non risus.
+								Suspendisse lectus tortor, dignissim sit amet,
+								adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor. lorem ipsum dolor
+								sit amet, consectetur adipiscing elit. Sed non
+								risus. Suspendisse lectus tortor, dignissim sit
+								amet, adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor.
+							</p>
+						</div>
+					</li>
+					<li class="slide games">
+						<a href="#" class="action">
+							<span>section title 3</span>
+						</a>
+						<div class="slide-content">
+							<h2>section title 3</h2>
+							<p>
+								lorem ipsum dolor sit amet, consectetur
+								adipiscing elit. Sed non risus. Suspendisse
+								lectus tortor, dignissim sit amet, adipiscing
+								nec, ultricies sed, dolor. Cras elementum
+								ultrices dignissim. Sed a libero. Sed cursus
+								turpis vitae tortor. lorem ipsum dolor sit amet,
+								consectetur adipiscing elit. Sed non risus.
+								Suspendisse lectus tortor, dignissim sit amet,
+								adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor. lorem ipsum dolor
+								sit amet, consectetur adipiscing elit. Sed non
+								risus. Suspendisse lectus tortor, dignissim sit
+								amet, adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor.
+							</p>
+						</div>
+					</li>
+					<li class="slide projects">
+						<a href="#" class="action">
+							<span>section title 4</span>
+						</a>
+						<div class="slide-content">
+							<h2>section title 4</h2>
+							<p>
+								lorem ipsum dolor sit amet, consectetur
+								adipiscing elit. Sed non risus. Suspendisse
+								lectus tortor, dignissim sit amet, adipiscing
+								nec, ultricies sed, dolor. Cras elementum
+								ultrices dignissim. Sed a libero. Sed cursus
+								turpis vitae tortor. lorem ipsum dolor sit amet,
+								consectetur adipiscing elit. Sed non risus.
+								Suspendisse lectus tortor, dignissim sit amet,
+								adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor. lorem ipsum dolor
+								sit amet, consectetur adipiscing elit. Sed non
+								risus. Suspendisse lectus tortor, dignissim sit
+								amet, adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor.
+							</p>
+						</div>
+					</li>
+					<li class="slide cv">
+						<a href="#" class="action">
+							<span>section title 5</span>
+						</a>
+						<div class="slide-content">
+							<h2>section title 5</h2>
+							<p>
+								lorem ipsum dolor sit amet, consectetur
+								adipiscing elit. Sed non risus. Suspendisse
+								lectus tortor, dignissim sit amet, adipiscing
+								nec, ultricies sed, dolor. Cras elementum
+								ultrices dignissim. Sed a libero. Sed cursus
+								turpis vitae tortor. lorem ipsum dolor sit amet,
+								consectetur adipiscing elit. Sed non risus.
+								Suspendisse lectus tortor, dignissim sit amet,
+								adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor. lorem ipsum dolor
+								sit amet, consectetur adipiscing elit. Sed non
+								risus. Suspendisse lectus tortor, dignissim sit
+								amet, adipiscing nec, ultricies sed, dolor. Cras
+								elementum ultrices dignissim. Sed a libero. Sed
+								cursus turpis vitae tortor.
+							</p>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
 	</body>
 </html>
 
-<!-- <style>
-	html,
+<script>
+	const buttons = document.querySelectorAll(".action");
+	buttons.forEach((button) => {
+		button.addEventListener("click", (e) => {
+			e.preventDefault();
+
+			const currentActive = document.querySelector(".slide.active");
+			if (currentActive) {
+				currentActive.classList.remove("active");
+			}
+
+			const parentLi = button.closest(".slide");
+			if (parentLi) {
+				parentLi.classList.add("active");
+			}
+		});
+	});
+</script>
+
+<style>
+	* {
+		padding: 0;
+		margin: 0;
+		box-sizing: border-box;
+	}
+
+	.container {
+		max-width: 900px;
+		margin: 50px auto;
+		padding: 0 20px;
+	}
+
+	.slides {
+		width: 100%;
+		display: flex;
+		border-radius: 10px;
+		overflow: hidden;
+	}
+
+	.slide {
+		list-style-type: none;
+		min-height: 400px;
+		width: 5%;
+		overflow: hidden;
+
+		transition: all 500ms linear;
+	}
+
+	.slide a.action {
+		display: block;
+		height: 100%;
+		position: relative;
+		transition: none;
+	}
+
+	.slide a.action span {
+		font-weight: 600;
+		color: #fff;
+		transform: rotate(270deg);
+		position: absolute;
+		top: 10%;
+		width: 140%;
+		left: -30%;
+		height: 100px;
+	}
+
+	.slide-content {
+		display: block;
+		width: 710px;
+		padding: 40px;
+		color: #fff;
+	}
+
+	.active {
+		width: 80%;
+	}
+
+	.active a.action {
+		display: none;
+	}
+
+	/* html,
 	body {
 		margin: 0;
 		width: 100%;
 		height: 100%;
-	}
-</style> -->
+	} */
+</style>

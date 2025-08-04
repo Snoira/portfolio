@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+.welcome {
+    background-color: #ebebdf;
+}
+
+.about {
+    background-color: #a8c2e0;
+}
+
+.games {
+    background-color: #ffc2d4;
+}
+
+.projects {
+    background-color: #ea631b;
+}
+
+.cv {
+    background-color: #28262C;
+}
