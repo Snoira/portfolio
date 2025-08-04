@@ -1,94 +1,93 @@
 ---
 interface Props {
+    contentType: string;
     title: string;
-    bgColor: string;
+    active?: boolean;
 }
 
-const { title, bgColor } = Astro.props;
+const { contentType, title, active } = Astro.props;
 ---
 
-<div class="slide open" style={`background: #${bgColor};`}>
-    <button class="btn">
-        <p class="title">{title}</p>
+<li class={`slide ${contentType} ${active ? "active" : ""}`}>
+    <button class="action">
+        <span class="title">{title}</span>
     </button>
-    <div
-        class="content w-full h-full flex flex-col items-center justify-center"
-    >
-        <slot />
+    <div class="slide-content">
+        <section>
+            <h1 class="title">{title}</h1>
+            <slot />
+        </section>
     </div>
-</div>
+</li>
 
 <style>
     .slide {
         display: flex;
-        align-items: center;
-        justify-content: space-between;
-        position: relative;
+        list-style-type: none;
+        height: 100dvh;
+        width: 5%;
         overflow: hidden;
-        /* transition: flex-grow 0.5s; */
-        transition: max-width 0.2s ease-out;
+
+        transition: all 500ms linear;
     }
 
-    .btn {
-        background: transparent;
+    button.action {
+        display: grid;
+        place-items: end center;
         cursor: pointer;
         height: 100%;
-        width: 90px;
-        display: flex;
-        align-items: flex-end;
-        justify-content: center;
+        min-width: calc(100vw * 0.05);
+        position: relative;
         overflow: hidden;
     }
 
-    .title {
-        font-size: 2rem;
-        color: #0b0829;
-    }
-
-    .btn p {
-        display: inline-block;
-        transform: rotate(-90deg);
+    button.action span {
+        transform: rotate(270deg);
         position: absolute;
-        width: 100%;
-        bottom: 50px;
+        width: 200px;
+        bottom: 15%;
+        text-align: start;
+        font-weight: 600;
     }
 
-    .content {
-        width: 0px;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        position: relative;
-        overflow: hidden;
+    .title{
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #28262c;
     }
 
-    /* .slide {
-        background-color: var(--bg-color, #f0f0f0);
-        border-radius: 8px;
-        padding: 16px;
-        margin: 16px 0;
+    h1{
+        margin-bottom: 20px;
     }
 
-    .btn {
-        background-color: transparent;
-        border: none;
-        cursor: pointer;
-        width: 100%;
-        text-align: left;
+    .slide.cv button.action span {
+        color: #ebebdf;
     }
 
-    .title {
-        font-size: 1.5rem;
-        color: var(--text-color, #333);
-    } */
-
-    /* .content {
-        display: none;  Initially hidden 
+    .slide.cv .slide-content {
+        color: #ebebdf;
     }
 
-    .slide.open .content {
-        display: block;   Show content when slide is open 
-    } */
+    .slide-content {
+        display: grid;
+        place-items: center;
+        min-width: 710px;
+        padding: 80px;
+        padding-left: 10px;
+        color: #28262c;
+    }
+
+    .active {
+        width: 80%;
+        display: grid;
+        place-items: center;
+    }
+
+    .active button.action {
+        display: none;
+    }
+
+    .active .slide-content {
+        padding-left: calc(100vw * 0.05);
+    }
 </style>

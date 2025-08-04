@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import Slide from "../components/Slide.astro";
 ---
 
 <!doctype html>
@@ -12,164 +13,79 @@ import "../styles/global.css";
 		<title>Astro Basics</title>
 	</head>
 	<body>
-		<!-- <slot /> -->
 		<div class="container">
 			<div class="container-slides">
 				<ul class="slides">
-					<li class="slide active welcome">
-						<button class="action">
-							<span>welcome</span>
-						</button>
-						<div class="slide-content">
-							<section>
-								<h1>section title 1</h1>
-								<p>
-									lorem ipsum dolor sit amet, consectetur
-									adipiscing elit. Sed non risus. Suspendisse
-									lectus tortor, dignissim sit amet,
-									adipiscing nec, ultricies sed, dolor. Cras
-									elementum ultrices dignissim. Sed a libero.
-									Sed cursus turpis vitae tortor. lorem ipsum
-									dolor sit amet, consectetur adipiscing elit.
-									Sed non risus. Suspendisse lectus tortor,
-									dignissim sit amet, adipiscing nec,
-									ultricies sed, dolor. Cras elementum
-									ultrices dignissim. Sed a libero. Sed cursus
-									turpis vitae tortor. lorem ipsum dolor sit
-									amet, consectetur adipiscing elit. Sed non
-									risus. Suspendisse lectus tortor, dignissim
-									sit amet, adipiscing nec, ultricies sed,
-									dolor. Cras elementum ultrices dignissim.
-									Sed a libero. Sed cursus turpis vitae
-									tortor.
-								</p>
-							</section>
-						</div>
-					</li>
-					<li class="slide about">
-						<button class="action">
-							<span>about</span>
-						</button>
-						<div class="slide-content">
-							<section>
-								<h1>section title 2</h1>
-								<p>
-									lorem ipsum dolor sit amet, consectetur
-									adipiscing elit. Sed non risus. Suspendisse
-									lectus tortor, dignissim sit amet,
-									adipiscing nec, ultricies sed, dolor. Cras
-									elementum ultrices dignissim. Sed a libero.
-									Sed cursus turpis vitae tortor. lorem ipsum
-									dolor sit amet, consectetur adipiscing elit.
-									Sed non risus. Suspendisse lectus tortor,
-									dignissim sit amet, adipiscing nec,
-									ultricies sed, dolor. Cras elementum
-									ultrices dignissim. Sed a libero. Sed cursus
-									turpis vitae tortor. lorem ipsum dolor sit
-									amet, consectetur adipiscing elit. Sed non
-									risus. Suspendisse lectus tortor, dignissim
-									sit amet, adipiscing nec, ultricies sed,
-									dolor. Cras elementum ultrices dignissim.
-									Sed a libero. Sed cursus turpis vitae
-									tortor.
-								</p>
-							</section>
-						</div>
-					</li>
-					<li class="slide games">
-						<button class="action">
-							<span>mini games</span>
-						</button>
-						<div class="slide-content">
-							<section>
-								<h1>section title 3</h1>
-								<p>
-									lorem ipsum dolor sit amet, consectetur
-									adipiscing elit. Sed non risus. Suspendisse
-									lectus tortor, dignissim sit amet,
-									adipiscing nec, ultricies sed, dolor. Cras
-									elementum ultrices dignissim. Sed a libero.
-									Sed cursus turpis vitae tortor. lorem ipsum
-									dolor sit amet, consectetur adipiscing elit.
-									Sed non risus. Suspendisse lectus tortor,
-									dignissim sit amet, adipiscing nec,
-									ultricies sed, dolor. Cras elementum
-									ultrices dignissim. Sed a libero. Sed cursus
-									turpis vitae tortor. lorem ipsum dolor sit
-									amet, consectetur adipiscing elit. Sed non
-									risus. Suspendisse lectus tortor, dignissim
-									sit amet, adipiscing nec, ultricies sed,
-									dolor. Cras elementum ultrices dignissim.
-									Sed a libero. Sed cursus turpis vitae
-									tortor.
-								</p>
-							</section>
-						</div>
-					</li>
-					<li class="slide projects">
-						<button class="action">
-							<span>projects</span>
-						</button>
-						<div class="slide-content">
-							<section>
-								<h1>section title 4</h1>
-								<p>
-									lorem ipsum dolor sit amet, consectetur
-									adipiscing elit. Sed non risus. Suspendisse
-									lectus tortor, dignissim sit amet,
-									adipiscing nec, ultricies sed, dolor. Cras
-									elementum ultrices dignissim. Sed a libero.
-									Sed cursus turpis vitae tortor. lorem ipsum
-									dolor sit amet, consectetur adipiscing elit.
-									Sed non risus. Suspendisse lectus tortor,
-									dignissim sit amet, adipiscing nec,
-									ultricies sed, dolor. Cras elementum
-									ultrices dignissim. Sed a libero. Sed cursus
-									turpis vitae tortor. lorem ipsum dolor sit
-									amet, consectetur adipiscing elit. Sed non
-									risus. Suspendisse lectus tortor, dignissim
-									sit amet, adipiscing nec, ultricies sed,
-									dolor. Cras elementum ultrices dignissim.
-									Sed a libero. Sed cursus turpis vitae
-									tortor.
-								</p>
-							</section>
-						</div>
-					</li>
-					<li class="slide cv">
-						<div>
-							<button class="action">
-								<span>cv</span>
-							</button>
-							<div class="slide-content">
-								<section>
-									<h1>section title 5</h1>
-									<p>
-										lorem ipsum dolor sit amet, consectetur
-										adipiscing elit. Sed non risus.
-										Suspendisse lectus tortor, dignissim sit
-										amet, adipiscing nec, ultricies sed,
-										dolor. Cras elementum ultrices
-										dignissim. Sed a libero. Sed cursus
-										turpis vitae tortor. lorem ipsum dolor
-										sit amet, consectetur adipiscing elit.
-										Sed non risus. Suspendisse lectus
-										tortor, dignissim sit amet, adipiscing
-										nec, ultricies sed, dolor. Cras
-										elementum ultrices dignissim. Sed a
-										libero. Sed cursus turpis vitae tortor.
-										lorem ipsum dolor sit amet, consectetur
-										adipiscing elit. Sed non risus.
-										Suspendisse lectus tortor, dignissim sit
-										amet, adipiscing nec, ultricies sed,
-										dolor. Cras elementum ultrices
-										dignissim. Sed a libero. Sed cursus
-										turpis vitae tortor.
-									</p>
-								</section>
-							</div>
-						</div>
-					</li>
+					<Slide contentType="welcome" title="hallå hej" active>
+						<p>
+							lorem ipsum dolor sit amet, consectetur adipiscing
+							elit. Sed non risus. Suspendisse lectus tortor,
+							dignissim sit amet, adipiscing nec, ultricies sed,
+							dolor. Cras elementum ultrices dignissim. Sed a
+							libero. Sed cursus turpis vitae tortor. lorem ipsum
+							dolor sit amet, consectetur adipiscing elit. Sed non
+							risus. Suspendisse lectus tortor, dignissim sit
+							amet, adipiscing nec, ultricies sed, dolor. Cras
+							elementum ultrices dignissim. Sed a libero. Sed
+							cursus turpis vitae tortor.
+						</p>
+					</Slide>
+					<Slide contentType="about" title="about ">
+						<p>
+							lorem ipsum dolor sit amet, consectetur adipiscing
+							elit. Sed non risus. Suspendisse lectus tortor,
+							dignissim sit amet, adipiscing nec, ultricies sed,
+							dolor. Cras elementum ultrices dignissim. Sed a
+							libero. Sed cursus turpis vitae tortor. lorem ipsum
+							dolor sit amet, consectetur adipiscing elit. Sed non
+							risus. Suspendisse lectus tortor, dignissim sit
+							amet, adipiscing nec, ultricies sed, dolor. Cras
+							elementum ultrices dignissim. Sed a libero. Sed
+							cursus turpis vitae tortor.
+						</p>
+					</Slide>
+					<Slide contentType="games" title="mini games">
+						<p>
+							lorem ipsum dolor sit amet, consectetur adipiscing
+							elit. Sed non risus. Suspendisse lectus tortor,
+							dignissim sit amet, adipiscing nec, ultricies sed,
+							dolor. Cras elementum ultrices dignissim. Sed a
+							libero. Sed cursus turpis vitae tortor. lorem ipsum
+							dolor sit amet, consectetur adipiscing elit. Sed non
+							risus. Suspendisse lectus tortor, dignissim sit
+							amet, adipiscing nec, ultricies sed, dolor. Cras
+							elementum ultrices dignissim. Sed a libero. Sed
+							cursus turpis vitae tortor.
+						</p>
+					</Slide>
+					<Slide contentType="projects" title="projects">
+						<p>
+							lorem ipsum dolor sit amet, consectetur adipiscing
+							elit. Sed non risus. Suspendisse lectus tortor,
+							dignissim sit amet, adipiscing nec, ultricies sed,
+							dolor. Cras elementum ultrices dignissim. Sed a
+							libero. Sed cursus turpis vitae tortor. lorem ipsum
+							dolor sit amet, consectetur adipiscing elit. Sed non
+							risus. Suspendisse lectus tortor, dignissim sit
+							amet, adipiscing nec, ultricies sed, dolor. Cras
+							elementum ultrices dignissim. Sed a libero. Sed
+							cursus turpis vitae tortor.
+						</p>
+					</Slide>
+					<Slide contentType="cv" title="cv">
+						<p>
+							lorem ipsum dolor sit amet, consectetur adipiscing
+							elit. Sed non risus. Suspendisse lectus tortor,
+							dignissim sit amet, adipiscing nec, ultricies sed,
+							dolor. Cras elementum ultrices dignissim. Sed a
+							libero. Sed cursus turpis vitae tortor. lorem ipsum
+							dolor sit amet, consectetur adipiscing elit. Sed non
+							risus. Suspendisse lectus tortor, dignissim sit
+							amet, adipiscing nec, ultricies sed, dolor. Cras
+							elementum ultrices dignissim. Sed a libero. Sed
+							cursus turpis vitae tortor.
+						</p>
+					</Slide>
 				</ul>
 			</div>
 		</div>
@@ -209,69 +125,5 @@ import "../styles/global.css";
 	.slides {
 		width: 100%;
 		display: flex;
-		/* behövs denna verkligen?? */
-		/* overflow: hidden; */
-	}
-
-	.slide {
-		display: flex;
-		list-style-type: none;
-		height: 100dvh;
-		width: 5%;
-		overflow: hidden;
-
-		transition: all 500ms linear;
-	}
-
-	button.action {
-		display: grid;
-		place-items: end center;
-		cursor: pointer;
-		height: 100%;
-		min-width: calc(100vw * 0.05);
-		position: relative;
-		overflow: hidden;
-	}
-
-	button.action span {
-		transform: rotate(270deg);
-		position: absolute;
-		width: 200px;
-		bottom: 15%;
-		text-align: start;
-		font-weight: 600;
-		font-size: 1.2rem;
-		color: #28262c;
-	}
-
-	.slide.cv button.action span {
-		color: #ebebdf;
-	}
-
-	.slide.cv .slide-content {
-		color: #ebebdf;
-	}
-
-	.slide-content {
-		display: grid;
-		place-items: center;
-		min-width: 710px;
-		padding: 80px;
-		padding-left: 10px;
-		color: #28262c;
-	}
-
-	.active {
-		width: 80%;
-		display: grid;
-		place-items: center;
-	}
-
-	.active button.action {
-		display: none;
-	}
-
-	.active .slide-content {
-		padding-left: calc(100vw * 0.05);
 	}
 </style>
