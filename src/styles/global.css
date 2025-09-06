@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-.welcome {
+/* .welcome {
     background-color: #ebebdf;
 }
 
@@ -9,13 +9,13 @@
 }
 
 .games {
-    background-color: #ffc2d4;
+    background-color: #28262C;
 }
 
 .projects {
-    background-color: #ea631b;
+    background-color: #ffc2d4;
 }
 
-.cv {
-    background-color: #28262C;
-}
+.contact {
+    background-color: #ea631b;
+} */

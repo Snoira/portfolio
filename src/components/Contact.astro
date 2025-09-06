@@ -1,0 +1,79 @@
+<section class="contact">
+    <h2 class="title">Contact me</h2>
+    <form class="contactForm">
+        <div class="inputGroup">
+            <label for="name">Name</label>
+            <input
+                class="inputField"
+                type="text"
+                id="name"
+                placeholder="Your Name"
+            />
+        </div>
+        <div class="inputGroup">
+            <label for="email">Email</label>
+            <input
+                class="inputField"
+                type="email"
+                id="email"
+                placeholder="Your Email"
+            />
+        </div>
+        <div class="inputGroup">
+            <label for="message">Message</label>
+            <textarea class="inputField" id="message" placeholder="Your Message"
+            ></textarea>
+        </div>
+        <button class="submitButton" type="submit">Send</button>
+    </form>
+</section>
+
+<style>
+    .contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .contactForm {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 300px;
+    }
+
+    .inputGroup {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .inputField {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+    }
+
+    .inputField:focus {
+        outline: 2px solid #ea631b;
+    }
+
+    .submitButton {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background-color: #ea631b;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .submitButton:hover {
+        background-color: #cf5720;
+    }
+</style>

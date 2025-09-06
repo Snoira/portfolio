@@ -53,11 +53,20 @@ const { contentType, title, active } = Astro.props;
     .title{
         font-size: 1.2rem;
         font-weight: 600;
-        color: #28262c;
+        /* color: #28262c; */
     }
 
     h1{
         margin-bottom: 20px;
+    }
+    
+    .slide-content {
+        display: grid;
+        place-items: center;
+        min-width: 710px;
+        padding: 80px;
+        padding-left: 10px;
+        color: #28262c;
     }
 
     .slide.cv button.action span {
@@ -66,15 +75,6 @@ const { contentType, title, active } = Astro.props;
 
     .slide.cv .slide-content {
         color: #ebebdf;
-    }
-
-    .slide-content {
-        display: grid;
-        place-items: center;
-        min-width: 710px;
-        padding: 80px;
-        padding-left: 10px;
-        color: #28262c;
     }
 
     .active {
