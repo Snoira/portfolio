@@ -1,0 +1,93 @@
+---
+interface Props {
+    contentType: string;
+    title: string;
+    active?: boolean;
+}
+
+const { contentType, title, active } = Astro.props;
+---
+
+<li class={`slide ${contentType} ${active ? "active" : ""}`}>
+    <button class="action">
+        <span class="title">{title}</span>
+    </button>
+    <div class="slide-content">
+        <section>
+            <h1 class="title">{title}</h1>
+            <slot />
+        </section>
+    </div>
+</li>
+
+<style>
+    .slide {
+        display: flex;
+        list-style-type: none;
+        height: 100dvh;
+        width: 5%;
+        overflow: hidden;
+
+        transition: all 500ms linear;
+    }
+
+    button.action {
+        display: grid;
+        place-items: end center;
+        cursor: pointer;
+        height: 100%;
+        min-width: calc(100vw * 0.05);
+        position: relative;
+        overflow: hidden;
+    }
+
+    button.action span {
+        transform: rotate(270deg);
+        position: absolute;
+        width: 200px;
+        bottom: 15%;
+        text-align: start;
+        font-weight: 600;
+    }
+
+    .title{
+        font-size: 1.2rem;
+        font-weight: 600;
+        /* color: #28262c; */
+    }
+
+    h1{
+        margin-bottom: 20px;
+    }
+    
+    .slide-content {
+        display: grid;
+        place-items: center;
+        min-width: 710px;
+        padding: 80px;
+        padding-left: 10px;
+        color: #28262c;
+    }
+
+    .slide.cv button.action span {
+        color: #ebebdf;
+    }
+
+    .slide.cv .slide-content {
+        color: #ebebdf;
+    }
+
+    .active {
+        width: 80%;
+        display: grid;
+        place-items: center;
+    }
+
+    .active button.action {
+        display: none;
+    }
+
+    .active .slide-content {
+        padding-left: calc(100vw * 0.05);
+    }
+</style>

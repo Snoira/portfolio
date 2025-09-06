@@ -1,0 +1,59 @@
+---
+import ProjectCard from "./ProjectCard.astro";
+---
+
+<section class="projects">
+    <h2>My work:</h2>
+    <ul>
+        <li>
+            <ProjectCard />
+        </li>
+        <li>
+            <ProjectCard />
+        </li>
+    </ul>
+</section>
+
+<style>
+    .projects {
+        height: calc(100dvh - 4rem);
+        scroll-snap-align: start;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+        /* padding: 40px 20px; */
+    }
+
+    .projects h2 {
+        font-size: clamp(1.5rem, 5vw, 2rem);
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    .projects ul {
+        list-style-type: none;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        width: 100%;
+        max-width: 1000px;
+        padding: 0;
+    }
+
+    .projects li {
+        /* background-color: #f9f9f9; */
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+    .projects li:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+    }
+</style>
